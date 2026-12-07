@@ -236,5 +236,19 @@
     "issuePrStale": 6,
     "prLongOpen": 23,
     "issueNoPr": 11
+  },
+  {
+    "week": "2026-W50",
+    "generatedAt": "2026-12-07T07:55:20.078Z",
+    "openIssues": 46,
+    "openPrs": 46,
+    "needsAction": 18,
+    "laneReview": 16,
+    "laneApprove": 2,
+    "laneAuthor": 26,
+    "issuePrClosed": 4,
+    "issuePrStale": 5,
+    "prLongOpen": 28,
+    "issueNoPr": 11
   }
 ]
